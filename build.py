@@ -2,9 +2,7 @@
 >>> import numpy as np
 >>> import matplotlib.pyplot as plt
 >>>
->>>
->>>
-shipments)]:
+(shipments)]:
 ...     df.to_csv(f"{name}.csv", index=False)
 ...
 ... dupes = orders[orders.duplicated(subset=["order_id"], keep=False)].assign(rea\
